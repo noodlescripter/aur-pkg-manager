@@ -1,0 +1,14 @@
+README.md
+setup.py
+aur_manager/__init__.py
+aur_manager/aur.py
+aur_manager/builder.py
+aur_manager/pacman.py
+aur_manager/ui.py
+aur_manager.egg-info/PKG-INFO
+aur_manager.egg-info/SOURCES.txt
+aur_manager.egg-info/dependency_links.txt
+aur_manager.egg-info/entry_points.txt
+aur_manager.egg-info/requires.txt
+aur_manager.egg-info/top_level.txt
+tests/test_core.py

@@ -1,0 +1,2 @@
+[console_scripts]
+aur-manager = aur_manager.ui:main
