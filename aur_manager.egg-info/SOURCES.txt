@@ -1,3 +1,4 @@
+LICENSE
 README.md
 setup.py
 aur_manager/__init__.py
